@@ -2,11 +2,14 @@
 
 Curated [Google Antigravity](https://antigravity.google/docs/skills/) agent skills stored under `.agents/skills/` so they auto-load in remote and local Antigravity sessions when this repository is attached or opened.
 
-Sources (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream MIT licenses):
+Sources (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream MIT licenses and notices):
 - [rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills) (commit `d6dfede`) — 15 skills
 - [obra/superpowers](https://github.com/obra/superpowers) v7.1.0 (commit `522986d`) — 15 skills
+- [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) (commit `9dd1234`) — 18 skills
+- [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill) (commit `bf43556`) — 1 skill
+- [AustinZ21/cinematic-skills](https://github.com/AustinZ21/cinematic-skills) (commit `0e5b3fe`) — 2 skills
 
-## Included Skills (30)
+## Included Skills (51)
 
 ### From `rmyndharis/antigravity-skills` (15)
 
@@ -58,6 +61,47 @@ Sources (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream MIT l
 | [`verification-before-completion`](.agents/skills/verification-before-completion/SKILL.md) | Require verified command output before claiming work is complete or passing. |
 | [`writing-plans`](.agents/skills/writing-plans/SKILL.md) | Write structured multi-step implementation plans from specs before coding. |
 | [`writing-skills`](.agents/skills/writing-skills/SKILL.md) | Author, edit, and test agent skills before deployment. |
+
+### From `CloudAI-X/threejs-skills` (18)
+
+| Skill | Summary |
+| :--- | :--- |
+| [`threejs-animation`](.agents/skills/threejs-animation/SKILL.md) | Keyframe, skeletal, morph-target, and procedural animation with clip blending (WebGL / WebGPU & TSL). |
+| [`threejs-asset-pipeline`](.agents/skills/threejs-asset-pipeline/SKILL.md) | Inspect, validate, and shrink glTF assets with `gltf-transform`, Draco, meshopt, and KTX2. |
+| [`threejs-audio`](.agents/skills/threejs-audio/SKILL.md) | Background music, positional 3D audio, autoplay handling, fades, and audio-reactive visuals. |
+| [`threejs-exporters`](.agents/skills/threejs-exporters/SKILL.md) | Browser export to glTF/GLB, STL, USDZ, OBJ, PLY, HDR render targets, and screenshots. |
+| [`threejs-fundamentals`](.agents/skills/threejs-fundamentals/SKILL.md) | Scene, camera, renderer, tone mapping, animation loop, transforms, and cleanup (WebGL / WebGPU & TSL). |
+| [`threejs-geometry`](.agents/skills/threejs-geometry/SKILL.md) | Built-in shapes, 3D text, vertex buffers, merging, instancing, batching, point clouds, and lines. |
+| [`threejs-interaction`](.agents/skills/threejs-interaction/SKILL.md) | Raycasting, camera controls, transform gizmos, drag, hover, and box selection. |
+| [`threejs-labels`](.agents/skills/threejs-labels/SKILL.md) | Flat/3D DOM overlays, canvas-text sprites, occlusion, hotspots, and embedded HTML/iframes. |
+| [`threejs-lighting`](.agents/skills/threejs-lighting/SKILL.md) | Physical light units, shadow maps, HDR environment lighting, light probes, and shadow tuning. |
+| [`threejs-loaders`](.agents/skills/threejs-loaders/SKILL.md) | Loading glTF (Draco/meshopt/KTX2), models, textures, HDR/EXR environments, progress, and disposal. |
+| [`threejs-materials`](.agents/skills/threejs-materials/SKILL.md) | Unlit, diffuse, specular, PBR, toon, point, line, and WebGPU/TSL node materials. |
+| [`threejs-performance`](.agents/skills/threejs-performance/SKILL.md) | Render stats, draw-call reduction, merging, instancing, LOD, shadow cost, and GPU compute particles. |
+| [`threejs-physics`](.agents/skills/threejs-physics/SKILL.md) | Rapier rigid bodies, colliders, fixed-step loops, collision events, ray casts, and character controllers. |
+| [`threejs-postprocessing`](.agents/skills/threejs-postprocessing/SKILL.md) | Composer pass chains, bloom, DOF, AO, color grading, and WebGPU/TSL post-processing. |
+| [`threejs-react-three-fiber`](.agents/skills/threejs-react-three-fiber/SKILL.md) | React Three Fiber & drei renderer setup, JSX scene graph, hooks, events, and adaptive performance. |
+| [`threejs-shaders`](.agents/skills/threejs-shaders/SKILL.md) | Custom GLSL vertex/fragment shaders, uniforms, shader chunks, extending materials, and TSL porting. |
+| [`threejs-textures`](.agents/skills/threejs-textures/SKILL.md) | Image loading, color spaces, UV transforms, cubemaps, HDR/KTX2, render targets, and texture memory. |
+| [`threejs-webxr`](.agents/skills/threejs-webxr/SKILL.md) | VR/AR WebXR sessions, camera rigs, controllers/hands, grabbing, teleporting, and surface placement. |
+
+### From `Moh4696/cinematic-skill` (1)
+
+| Skill | Summary |
+| :--- | :--- |
+| [`cinematic-film`](.agents/skills/cinematic-film/SKILL.md) | Narrated code-generated cinematic films with continuous camera moves, timed voiceover, sound effects, and captions. |
+
+### From `AustinZ21/cinematic-skills` (2)
+
+| Skill | Summary |
+| :--- | :--- |
+| [`shot-director`](.agents/skills/shot-director/SKILL.md) | Plan, prompt, and critique shots like a director (22 camera moves, prompt templates, cheat sheets, failure checklist). |
+| [`still-to-film`](.agents/skills/still-to-film/SKILL.md) | Turn still images into cinematic films using depth-parallax WebGL shots, optional Blender CG inserts, grading, and QA. |
+
+## Related Design References
+
+These repositories are reference collections (not `SKILL.md` agent skills) and are linked here rather than copied into `.agents/skills/`:
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — Curated collection of 134 website `DESIGN.md` design-system analyses (MIT License).
 
 ## Usage
 
