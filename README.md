@@ -8,8 +8,9 @@ Sources (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream MIT l
 - [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) (commit `9dd1234`) — 18 skills
 - [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill) (commit `bf43556`) — 1 skill
 - [AustinZ21/cinematic-skills](https://github.com/AustinZ21/cinematic-skills) (commit `0e5b3fe`) — 2 skills
+- [khirendra03/antigravity-project-audit-framework](https://github.com/khirendra03/antigravity-project-audit-framework) v1.1.0 (commit `b4c8af2`) — 5 skills
 
-## Included Skills (51)
+## Included Skills (56)
 
 ### From `rmyndharis/antigravity-skills` (15)
 
@@ -97,6 +98,18 @@ Sources (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream MIT l
 | :--- | :--- |
 | [`shot-director`](.agents/skills/shot-director/SKILL.md) | Plan, prompt, and critique shots like a director (22 camera moves, prompt templates, cheat sheets, failure checklist). |
 | [`still-to-film`](.agents/skills/still-to-film/SKILL.md) | Turn still images into cinematic films using depth-parallax WebGL shots, optional Blender CG inserts, grading, and QA. |
+
+### From `khirendra03/antigravity-project-audit-framework` v1.1.0 (5)
+
+*(Skills only — the standalone repo's read-only `AGENTS.md`, rules, and helper scripts are intentionally kept separate so normal coding sessions stay writable.)*
+
+| Skill | Summary |
+| :--- | :--- |
+| [`controlled-fix`](.agents/skills/controlled-fix/SKILL.md) | Implement only explicitly approved audit finding IDs with minimal diffs, regression tests, and honest verification. |
+| [`full-project-audit`](.agents/skills/full-project-audit/SKILL.md) | Coordinate a read-only multi-specialist audit for bugs, security, data-integrity, and prioritized improvements. |
+| [`project-discovery`](.agents/skills/project-discovery/SKILL.md) | Build a read-only inventory and architecture profile of an unfamiliar repository before auditing it. |
+| [`release-readiness`](.agents/skills/release-readiness/SKILL.md) | Evaluate release go/no-go readiness without tagging, publishing, or deploying. |
+| [`security-audit`](.agents/skills/security-audit/SKILL.md) | Defensive read-only security and dependency review (trust boundaries, injection, secrets metadata, lockfiles). |
 
 ## Related Design References
 
