@@ -2,15 +2,21 @@
 
 Curated [Google Antigravity](https://antigravity.google/docs/skills/) agent skills stored under `.agents/skills/` so they auto-load in remote and local Antigravity sessions when this repository is attached or opened.
 
-Sources (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream MIT licenses and notices):
+Sources (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream MIT / CC-BY-4.0 licenses and notices):
 - [rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills) (commit `d6dfede`) — 15 skills
 - [obra/superpowers](https://github.com/obra/superpowers) v7.1.0 (commit `522986d`) — 15 skills
 - [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) (commit `9dd1234`) — 18 skills
 - [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill) (commit `bf43556`) — 1 skill
 - [AustinZ21/cinematic-skills](https://github.com/AustinZ21/cinematic-skills) (commit `0e5b3fe`) — 2 skills
 - [khirendra03/antigravity-project-audit-framework](https://github.com/khirendra03/antigravity-project-audit-framework) v1.1.0 (commit `b4c8af2`) — 5 skills
+- [heydamir/unslop](https://github.com/heydamir/unslop) (commit `86c7e48`, CC-BY-4.0) — 1 skill
+- [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) (commit `1a49b22`) — 1 skill
+- [backnotprop/pstack](https://github.com/backnotprop/pstack) (commit `b5c32a3`) — 5 skills
+- [DannyMac180/skills](https://github.com/DannyMac180/skills) (`slop-editor`, commit `c664d65`) — 8 skills
+- [wondelai/skills](https://github.com/wondelai/skills) (commit `b42b7c3`) — 6 skills
+- [arjun988/blender-skills](https://github.com/arjun988/blender-skills) (Lite pack, commit `7867ac6`) — 19 skills
 
-## Included Skills (56)
+## Included Skills (96)
 
 ### From `rmyndharis/antigravity-skills` (15)
 
@@ -111,10 +117,84 @@ Sources (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream MIT l
 | [`release-readiness`](.agents/skills/release-readiness/SKILL.md) | Evaluate release go/no-go readiness without tagging, publishing, or deploying. |
 | [`security-audit`](.agents/skills/security-audit/SKILL.md) | Defensive read-only security and dependency review (trust boundaries, injection, secrets metadata, lockfiles). |
 
-## Related Design References
+### From `heydamir/unslop` (1) — CC BY 4.0
 
-These repositories are reference collections (not `SKILL.md` agent skills) and are linked here rather than copied into `.agents/skills/`:
-- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — Curated collection of 134 website `DESIGN.md` design-system analyses (MIT License).
+| Skill | Summary |
+| :--- | :--- |
+| [`unslop`](.agents/skills/unslop/SKILL.md) | Redesign generic AI-looking UI into characterful interfaces (spacing, color, icons, copy, type, layout, motion). |
+
+### From `dickwu/apple-design-skill` (1)
+
+| Skill | Summary |
+| :--- | :--- |
+| [`apple-design`](.agents/skills/apple-design/SKILL.md) | Review, audit, and build iOS, macOS, and cross-platform UIs against Apple's Human Interface Guidelines. |
+
+### From `backnotprop/pstack` (5)
+
+| Skill | Summary |
+| :--- | :--- |
+| [`architect`](.agents/skills/architect/SKILL.md) | Sketch types, signatures, and module structure before coding and stay aligned during implementation. |
+| [`benchmark-checklist`](.agents/skills/benchmark-checklist/SKILL.md) | Vet performance measurements (limiters, repeatability, tuning, errors) before reporting or acting on numbers. |
+| [`blast-radius`](.agents/skills/blast-radius/SKILL.md) | Trace what a change could break beyond the diff and verify safety by running real code. |
+| [`statechart`](.agents/skills/statechart/SKILL.md) | Check TLA+ models with TLC or Lean 4 proofs and visualize counterexamples/proof graphs in Mermaid. |
+| [`technical-writing`](.agents/skills/technical-writing/SKILL.md) | Diátaxis structure, Google developer style, STE instructions, and Global English technical-writing standard. |
+
+### From `DannyMac180/skills` (`slop-editor`, 8)
+
+| Skill | Summary |
+| :--- | :--- |
+| [`slop-editor`](.agents/skills/slop-editor/SKILL.md) | Route a writing piece to the right `slop-editor` editing stage. |
+| [`slop-think`](.agents/skills/slop-think/SKILL.md) | Clarify what you are trying to say, to whom, and why before drafting prose. |
+| [`slop-outline`](.agents/skills/slop-outline/SKILL.md) | Explore 3–4 distinct structural outlines before writing a draft. |
+| [`slop-cold-read`](.agents/skills/slop-cold-read/SKILL.md) | Critique a draft as a cold first reader without rewriting it. |
+| [`slop-cut`](.agents/skills/slop-cut/SKILL.md) | Audit a draft against the -10% rule, flagging hedges, filler, and dead weight. |
+| [`slop-play`](.agents/skills/slop-play/SKILL.md) | Apply playful literary lenses to break flat, uniform phrasing. |
+| [`slop-short`](.agents/skills/slop-short/SKILL.md) | Edit short-form posts for clarity, pull, compression, and voice. |
+| [`slop-variations`](.agents/skills/slop-variations/SKILL.md) | Generate five distinct variations of a clunky sentence or paragraph. |
+
+### From `wondelai/skills` (6)
+
+| Skill | Summary |
+| :--- | :--- |
+| [`ddia-systems`](.agents/skills/ddia-systems/SKILL.md) | Database choice, sharding, replication, consistency, and distributed-data trade-offs. |
+| [`design-everyday-things`](.agents/skills/design-everyday-things/SKILL.md) | Affordances, signifiers, feedback, conceptual models, and error-prevention UX principles. |
+| [`refactoring-ui`](.agents/skills/refactoring-ui/SKILL.md) | Visual hierarchy, spacing, contrast, color, and layout fixes for web interfaces. |
+| [`release-it`](.agents/skills/release-it/SKILL.md) | Timeouts, retries, health checks, circuit breakers, zero-downtime deploys, and stability patterns. |
+| [`ux-heuristics`](.agents/skills/ux-heuristics/SKILL.md) | Usability audits, severity ranking, navigation/form checks, and flow evaluations. |
+| [`web-typography`](.agents/skills/web-typography/SKILL.md) | Font pairing, sizing, line height, loading performance, and web readability. |
+
+### From `arjun988/blender-skills` (Lite pack, 19)
+
+| Skill | Summary |
+| :--- | :--- |
+| [`asset-optimization`](.agents/skills/asset-optimization/SKILL.md) | Validate and optimize polycount, topology, UV efficiency, materials, and naming. |
+| [`blender-director`](.agents/skills/blender-director/SKILL.md) | Plan Blender asset pipelines and coordinate disciplines. |
+| [`blender-modeler`](.agents/skills/blender-modeler/SKILL.md) | Core Edit Mode, modifiers, collections, precision modeling, and scene organization. |
+| [`character-artist`](.agents/skills/character-artist/SKILL.md) | Anatomy, stylization, facial topology, clothing, hair, and animation-ready meshes. |
+| [`environment-artist`](.agents/skills/environment-artist/SKILL.md) | Modular kits, buildings, terrain, vegetation, architecture, and composition. |
+| [`export-pipeline`](.agents/skills/export-pipeline/SKILL.md) | Export to FBX, glTF, OBJ, USD, and Alembic with clean scale, pivots, and normals. |
+| [`hard-surface`](.agents/skills/hard-surface/SKILL.md) | Hard-surface modeling for mechanical, architectural, vehicle, and sci-fi assets. |
+| [`lighting`](.agents/skills/lighting/SKILL.md) | Three-point, HDRI, volumetric, rim, and mood lighting in Blender. |
+| [`lookdev`](.agents/skills/lookdev/SKILL.md) | Iterative material, lighting, camera, and screenshot comparison loop. |
+| [`materials`](.agents/skills/materials/SKILL.md) | PBR and stylized materials for metal, wood, concrete, fabric, glass, and weathering. |
+| [`prop-artist`](.agents/skills/prop-artist/SKILL.md) | Everyday and hero prop modeling, furniture, tools, and kitbash parts. |
+| [`qa-review`](.agents/skills/qa-review/SKILL.md) | Viewport screenshot QA, validation checklists, naming audits, and ship/no-ship gates. |
+| [`realistic-style`](.agents/skills/realistic-style/SKILL.md) | Photorealistic art direction, photogrammetry cleanup, real-world scale, and PBR fidelity. |
+| [`rendering`](.agents/skills/rendering/SKILL.md) | Cycles and Eevee sampling, denoising, camera setup, passes, and color management. |
+| [`retopology`](.agents/skills/retopology/SKILL.md) | Low-poly, quad-dominant retopology with clean edge loops for animation. |
+| [`sculpting`](.agents/skills/sculpting/SKILL.md) | Dyntopo, multiresolution, brushes, alphas, and organic/hard-surface detailing. |
+| [`stylized-style`](.agents/skills/stylized-style/SKILL.md) | Shape language, exaggeration, color harmony, NPR shading, and hand-painted assets. |
+| [`texture-workflow`](.agents/skills/texture-workflow/SKILL.md) | Atlases, AO/curvature/normal/roughness baking, decals, and memory optimization. |
+| [`uv-workflow`](.agents/skills/uv-workflow/SKILL.md) | Seam placement, UV packing, texel density, UDIM, and lightmap UVs. |
+
+## Related References (Not Bundled)
+
+These repositories are linked rather than copied into `.agents/skills/`:
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — Curated collection of 134 website `DESIGN.md` design-system analyses (MIT License; not `SKILL.md` skills).
+- [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — Already provided by Antigravity's connected `gemini-api` plugin (Apache 2.0).
+- [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) — Requires the owner-installed `100x CLI 0.2.1` binary (MIT License).
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 2D game-sprite suite (`220 MB` repo including `src/`; MIT License).
+- [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) — Stickman animation skill (`782 MB` bundled media inside `skills/`; MIT License).
 
 ## Usage
 
